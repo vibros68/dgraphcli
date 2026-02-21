@@ -1,0 +1,5 @@
+dgraph:
+  alpha_endpoint: http://localhost:8080/admin
+  guardian_user: groot
+  guardian_password: password
+  output_csv: tenants.csv
